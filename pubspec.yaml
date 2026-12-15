@@ -15,7 +15,7 @@ dependencies:
   intl: ^0.20.2
   # Cross-platform WireGuard native bridge (Android VpnService / Apple NE / Wintun / TUN).
   # NOTE: API is WireGuardFlutter.instance.
-  wireguard_flutter_plus: ^1.0.7
+  wireguard_flutter_plus: ^1.0.9
   # Device ID, private key, API token in Keychain/Keystore.
   flutter_secure_storage: ^11.2.0
   # X25519 keypair generation (Curve25519).
@@ -23,11 +23,11 @@ dependencies:
   # HTTP client for FastAPI backend.
   dio: ^5.7.0
   # Linux session-bus probe for StatusNotifier host availability.
-  dbus: ^0.8.0
+  dbus: ^0.8.1
   # Synchronous SHA-256 for the optional TLS leaf-certificate pin.
-  crypto: ^3.0.0
+  crypto: ^3.0.8
   # State management.
-  flutter_riverpod: ^3.4.3
+  flutter_riverpod: ^3.5.0
   # Idempotency-Key generation for POST /vpn-devices.
   uuid: ^4.4.0
   flutter_web_auth_2: ^5.1.0
@@ -38,13 +38,13 @@ dependencies:
   connectivity_plus: ^7.3.2
   # Desktop-only: intercepts the window close button and hides/shows/focuses
   # the native window (see `lib/core/desktop/`).
-  window_manager: ^0.5.2
+  window_manager: ^0.6.0
   # Desktop-only tray/menu-bar icon: StatusNotifier on Linux, notification-area
   # on Windows, status item on macOS.
-  tray_manager: ^0.8.0
+  tray_manager: ^0.8.3
   # Direct use only for nativeapi's Size in the desktop tray icon setup (the
   # iconSize setter takes nativeapi's type since tray_manager 0.8).
-  nativeapi: ^0.5.2
+  nativeapi: ^0.5.10
 
 dev_dependencies:
   flutter_test:
@@ -54,7 +54,7 @@ dev_dependencies:
   integration_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  build_runner: ^2.16.2
+  build_runner: ^2.17.1
   freezed: ^4.0.1
   json_serializable: ^6.14.1
   flutter_launcher_icons: ^0.14.4
